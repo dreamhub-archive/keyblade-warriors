@@ -1,0 +1,327 @@
+macro "macro"
+	elem 
+		name = "TAB"
+		command = "lockOn"
+		is-disabled = false
+	elem 
+		name = "CENTER+REP"
+		command = ".center"
+		is-disabled = false
+	elem 
+		name = "RETURN"
+		command = "inputOpen"
+		is-disabled = false
+	elem 
+		name = "SPACE"
+		command = "activateAbility"
+		is-disabled = false
+	elem 
+		name = "NORTHEAST+REP"
+		command = ".northeast"
+		is-disabled = false
+	elem 
+		name = "SOUTHEAST+REP"
+		command = ".southeast"
+		is-disabled = false
+	elem 
+		name = "SOUTHWEST+REP"
+		command = ".southwest"
+		is-disabled = false
+	elem 
+		name = "NORTHWEST+REP"
+		command = ".northwest"
+		is-disabled = false
+	elem 
+		name = "WEST+REP"
+		command = ".west"
+		is-disabled = false
+	elem 
+		name = "NORTH+REP"
+		command = ".north"
+		is-disabled = false
+	elem 
+		name = "EAST+REP"
+		command = ".east"
+		is-disabled = false
+	elem 
+		name = "SOUTH+REP"
+		command = ".south"
+		is-disabled = false
+	elem 
+		name = "1"
+		command = "itemOpenVerb"
+		is-disabled = false
+	elem 
+		name = "2"
+		command = "DisplayQuestLog"
+		is-disabled = false
+	elem 
+		name = "3"
+		command = "openStats"
+		is-disabled = false
+	elem 
+		name = "A"
+		command = "activateSelected"
+		is-disabled = false
+	elem 
+		name = "E"
+		command = "interact"
+		is-disabled = false
+	elem 
+		name = "Q"
+		command = "backMenu"
+		is-disabled = false
+	elem 
+		name = "S"
+		command = "navigateCommandDown"
+		is-disabled = false
+	elem 
+		name = "W"
+		command = "navigateCommandUP"
+		is-disabled = false
+
+
+window "default"
+	elem "default"
+		type = MAIN
+		pos = 281,0
+		size = 802x690
+		anchor1 = none
+		anchor2 = none
+		font-family = ""
+		font-size = 0
+		font-style = ""
+		text-color = #000000
+		background-color = #000000
+		is-visible = true
+		is-disabled = false
+		is-transparent = false
+		is-default = true
+		border = none
+		drop-zone = false
+		right-click = false
+		saved-params = "pos;size;is-minimized;is-maximized"
+		on-size = ""
+		title = "Keyblade Warriors"
+		titlebar = false
+		statusbar = false
+		can-close = true
+		can-minimize = true
+		can-resize = false
+		is-pane = false
+		is-minimized = false
+		is-maximized = false
+		can-scroll = none
+		icon = 'Icons\\items\\pic.dmi'
+		image = ""
+		image-mode = stretch
+		keep-aspect = false
+		transparent-color = none
+		alpha = 255
+		macro = "macro"
+		menu = "menu"
+		on-close = ""
+	elem "output2"
+		type = OUTPUT
+		pos = 32,477
+		size = 200x196
+		anchor1 = 4,69
+		anchor2 = 29,97
+		font-family = ""
+		font-size = 0
+		font-style = ""
+		text-color = #000000
+		background-color = #ffffff
+		is-visible = true
+		is-disabled = false
+		is-transparent = false
+		is-default = false
+		border = none
+		drop-zone = false
+		right-click = false
+		saved-params = "max-lines"
+		on-size = ""
+		link-color = #0000ff
+		visited-color = #ff00ff
+		style = ""
+		enable-http-images = false
+		max-lines = 1000
+		image = ""
+	elem "info1"
+		type = INFO
+		pos = 603,477
+		size = 163x200
+		anchor1 = 75,69
+		anchor2 = 96,98
+		font-family = ""
+		font-size = 0
+		font-style = ""
+		text-color = #000000
+		background-color = #ffffff
+		is-visible = true
+		is-disabled = false
+		is-transparent = false
+		is-default = true
+		border = none
+		drop-zone = true
+		right-click = false
+		saved-params = ""
+		on-size = ""
+		highlight-color = #00ff00
+		tab-text-color = #000000
+		tab-background-color = none
+		tab-font-family = ""
+		tab-font-size = 0
+		tab-font-style = ""
+		allow-html = true
+		multi-line = true
+		on-show = ""
+		on-hide = ""
+		on-tab = ""
+		prefix-color = #000000
+		suffix-color = #000000
+	elem "map1"
+		type = MAP
+		pos = 0,0
+		size = 802x690
+		anchor1 = 0,0
+		anchor2 = 100,100
+		font-family = ""
+		font-size = 0
+		font-style = ""
+		text-color = none
+		background-color = none
+		is-visible = true
+		is-disabled = false
+		is-transparent = false
+		is-default = false
+		border = none
+		drop-zone = true
+		right-click = false
+		saved-params = "icon-size"
+		on-size = ""
+		icon-size = 32
+		text-mode = false
+		letterbox = true
+		zoom = 1
+		on-show = ""
+		on-hide = ""
+		style = ""
+	elem "output1"
+		type = OUTPUT
+		pos = 640,156
+		size = 152x274
+		anchor1 = 80,23
+		anchor2 = 99,62
+		font-family = ""
+		font-size = 8
+		font-style = "bold"
+		text-color = #ffffff
+		background-color = #4f1f61
+		is-visible = true
+		is-disabled = false
+		is-transparent = false
+		is-default = true
+		border = none
+		drop-zone = false
+		right-click = false
+		saved-params = "max-lines"
+		on-size = ""
+		link-color = #0000ff
+		visited-color = #ff00ff
+		style = ""
+		enable-http-images = false
+		max-lines = 1000
+		image = ""
+	elem "input1"
+		type = INPUT
+		pos = 288,500
+		size = 208x21
+		anchor1 = 36,72
+		anchor2 = 62,76
+		font-family = ""
+		font-size = 12
+		font-style = "bold"
+		text-color = #5a1874
+		background-color = #f4fcff
+		is-visible = true
+		is-disabled = false
+		is-transparent = false
+		is-default = false
+		border = none
+		drop-zone = false
+		right-click = false
+		saved-params = ""
+		on-size = ""
+		command = "inputSay"
+		multi-line = false
+		is-password = false
+		no-command = false
+
+window "window1"
+	elem "window1"
+		type = MAIN
+		pos = 281,0
+		size = 640x480
+		anchor1 = none
+		anchor2 = none
+		font-family = ""
+		font-size = 0
+		font-style = ""
+		text-color = #000000
+		background-color = none
+		is-visible = false
+		is-disabled = false
+		is-transparent = false
+		is-default = false
+		border = none
+		drop-zone = false
+		right-click = false
+		saved-params = "pos;size;is-minimized;is-maximized"
+		on-size = ""
+		title = ""
+		titlebar = true
+		statusbar = true
+		can-close = true
+		can-minimize = true
+		can-resize = true
+		is-pane = false
+		is-minimized = false
+		is-maximized = false
+		can-scroll = none
+		icon = ""
+		image = ""
+		image-mode = stretch
+		keep-aspect = false
+		transparent-color = none
+		alpha = 255
+		macro = ""
+		menu = ""
+		on-close = ""
+	elem "label1"
+		type = LABEL
+		pos = 160,168
+		size = 304x152
+		anchor1 = 25,35
+		anchor2 = 73,67
+		font-family = ""
+		font-size = 20
+		font-style = "bold"
+		text-color = #fff2f2
+		background-color = #634192
+		is-visible = true
+		is-disabled = false
+		is-transparent = false
+		is-default = false
+		border = none
+		drop-zone = false
+		right-click = false
+		saved-params = ""
+		on-size = ""
+		text = "SEVER FULL 20/20\n\nPlease try again later."
+		image = ""
+		image-mode = center
+		keep-aspect = false
+		align = center
+		text-wrap = false
+
