@@ -22,4 +22,6 @@ Items are **generated** rather than placed — there is a dedicated generation s
 **Browse it with sprite previews and in-page file viewing:**
 https://archive.atomixentertainment.org/keyblade-warriors
 
+Part of a [93-project archive of publicly released BYOND / Dream Maker game source](https://github.com/dreamhub-archive), preserved so it stays available.
+
 If a game is yours and you want credit added, reach out through the site above.
