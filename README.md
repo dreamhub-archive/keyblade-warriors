@@ -20,7 +20,7 @@ Items are **generated** rather than placed — there is a dedicated generation s
 | **Contents** | 38 source files · 4 maps · 301 icon sheets · 136 sounds |
 
 **Browse it with sprite previews and in-page file viewing:**
-https://archive.atomixentertainment.org/keyblade-warriors
+https://atomixentertainment.org/keyblade-warriors
 
 Part of a [93-project archive of publicly released BYOND / Dream Maker game source](https://github.com/dreamhub-archive), preserved so it stays available.
 
